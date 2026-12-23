@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мастерская велосипедов: ремонт, сборка, обслуживание.">
+  <title>Главная — Велоцех</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&family=Unbounded:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo__mark">●</span> Велоцех</a>
+      <nav class="nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link--active" href="index.html" aria-current="page">Главная</a>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="services.html">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="prices.html">Цены</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О нас</a></li>
+          <li class="nav__item"><a class="nav__link" href="works.html">Работы</a></li>
+          <li class="nav__item"><a class="nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="page__main">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Ваш велосипед снова едет</h1>
+          <p class="hero__text">Чиним городские, горные и детские велосипеды. Называем цену до начала работы и
+            возвращаем старые детали.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="contacts.html">Записаться на ремонт</a>
+            <a class="button button--ghost" href="prices.html">Посмотреть цены</a>
+          </div>
+        </div>
+        <svg class="hero__wheel" viewbox="0 0 400 400" role="img" aria-label="Велосипедное колесо">
+          <g fill="none" stroke="#23272b" stroke-width="3">
+            <circle cx="200" cy="200" r="190" stroke-width="14" />
+            <circle cx="200" cy="200" r="150" stroke-width="6" stroke="#2346f5" />
+            <line x1="200" y1="200" x2="350.0" y2="200.0" />
+            <line x1="200" y1="200" x2="338.6" y2="257.4" />
+            <line x1="200" y1="200" x2="306.1" y2="306.1" />
+            <line x1="200" y1="200" x2="257.4" y2="338.6" />
+            <line x1="200" y1="200" x2="200.0" y2="350.0" />
+            <line x1="200" y1="200" x2="142.6" y2="338.6" />
+            <line x1="200" y1="200" x2="93.9" y2="306.1" />
+            <line x1="200" y1="200" x2="61.4" y2="257.4" />
+            <line x1="200" y1="200" x2="50.0" y2="200.0" />
+            <line x1="200" y1="200" x2="61.4" y2="142.6" />
+            <line x1="200" y1="200" x2="93.9" y2="93.9" />
+            <line x1="200" y1="200" x2="142.6" y2="61.4" />
+            <line x1="200" y1="200" x2="200.0" y2="50.0" />
+            <line x1="200" y1="200" x2="257.4" y2="61.4" />
+            <line x1="200" y1="200" x2="306.1" y2="93.9" />
+            <line x1="200" y1="200" x2="338.6" y2="142.6" />
+            <circle cx="200" cy="200" r="22" fill="#23272b" />
+            <circle cx="200" cy="200" r="8" fill="#ffd23f" stroke="none" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Почему к нам возвращаются</h2>
+        <ul class="facts">
+          <li class="facts__item">
+            <h3 class="facts__name">Цена до работы</h3>
+            <p class="facts__text">Мастер осматривает велосипед, пишет список работ и стоимость. Без вашего «да» ничего
+              не меняем.</p>
+          </li>
+          <li class="facts__item">
+            <h3 class="facts__name">Ремонт за один день</h3>
+            <p class="facts__text">Проколы, тормоза и настройка скоростей готовы в день обращения. Сложные работы — за
+              два-три дня.</p>
+          </li>
+          <li class="facts__item">
+            <h3 class="facts__name">Гарантия 30 дней</h3>
+            <p class="facts__text">Если после ремонта что-то разболталось, подтянем бесплатно.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <h2 class="section__title">Что мы делаем</h2>
+        <div class="services">
+          <article class="service">
+            <h3 class="service__title">Ремонт колёс</h3>
+            <p class="service__text">Заклеим камеру, заменим покрышку, выправим «восьмёрку».</p>
+            <p class="service__price">от 25 000 сум</p>
+          </article>
+          <article class="service service--accent">
+            <h3 class="service__title">Настройка скоростей</h3>
+            <p class="service__text">Отрегулируем переключатели, заменим тросы и рубашки.</p>
+            <p class="service__price">от 40 000 сум</p>
+          </article>
+          <article class="service">
+            <h3 class="service__title">Сезонное ТО</h3>
+            <p class="service__text">Разберём, помоем, смажем и проверим каждый узел.</p>
+            <p class="service__price">от 150 000 сум</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="container cta__inner">
+        <h2 class="cta__title">Привезите велосипед — скажем цену за 10 минут</h2>
+        <a class="button cta__button" href="contacts.html">Записаться на ремонт</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">© 2026 Велоцех. Ремонт и сборка велосипедов.</p>
+      <p class="footer__text">Звоните: <a class="footer__link" href="tel:+998901234567">+998 90 123-45-67</a></p>
+    </div>
+  </footer>
+</body>
+
+</html>
